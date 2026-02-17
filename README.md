@@ -1,16 +1,42 @@
-# randomdogimagegenerator
+# 🐶 Random Dog Image Generator
 
-A new Flutter project.
+A simple Flutter application that fetches and displays random dog images using a public API.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+- Fetches random dog images from API
+- Clean and minimal UI
+- Loading indicator while fetching data
+- Safe async handling using mounted check
+- Button disabled during loading
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠 Built With
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter
+- Dart
+- HTTP package
+- Dog CEO Public API
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📦 API Used
+
+https://dog.ceo/api/breeds/image/random
+
+## 📸 How It Works
+
+1. App loads a random dog image on startup.
+2. Press the "New Dog Image" button to fetch another image.
+3. A loading indicator appears while fetching.
+
+## 🧠 Learning Concepts
+
+- API Integration in Flutter
+- JSON Parsing using Model Class
+- State Management with setState
+- Async & Await
+- Lifecycle methods (initState)
+- Mounted safety check
+
+
+
+Made with ❤️ using Flutter
+
